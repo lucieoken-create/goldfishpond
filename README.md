@@ -8,7 +8,7 @@ A little garden pond to keep open in a tab. Poke the water, feed the fish, pat t
 
 ## The idea
 
-An old-school Flash toy, the kind you'd leave running for no reason, set in a garden pond and inspired by summer in the Netherlands. There are no scores, streaks or goals. The brief was for a storybook garden that feels drawn by hand and a little imperfect. It works if someone smiles, leaves the tab open and sends the link to somebody else.
+An old-school Flash toy, set in a garden pond and inspired by summer in the Netherlands. This was originally made to test the capabilities of Claude Fable 5.2. 
 
 ## Things to try
 
